@@ -1,0 +1,18 @@
+# Secrets. These must never be committed (brief: no passwords, keys or tokens in the repo)
+.env
+*.key
+*.pem
+*.crt
+*.csr
+*.srl
+security/certs/
+firmware/**/secrets.h
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Local runtime data
+gateway/data/
