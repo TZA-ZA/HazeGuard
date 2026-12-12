@@ -1,0 +1,17 @@
+# FINAL system: TLS on 8883 with client certificates and ACLs. 1883 is not published.
+services:
+  mosquitto:
+    ports:
+      - "8883:8883"
+    volumes:
+      - ./mosquitto/tls.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./data/broker-certs:/mosquitto/certs:ro
+  worker:
+    environment:
+      MQTT_TLS: "1"
+      MQTT_PORT: "8883"
+      MQTT_CA: /certs/ca.crt
+      MQTT_CERT: /certs/gateway.crt
+      MQTT_KEY: /certs/gateway.key
+    volumes:
+      - ./data/worker-certs:/certs:ro
