@@ -1,0 +1,15 @@
+# Usernames are the certificate CNs. Anything not listed here is denied.
+
+user node1
+topic write campus/node1/telemetry
+topic write campus/node1/status
+
+user node2
+topic write campus/node2/telemetry
+topic write campus/node2/status
+topic read campus/node2/cmd
+
+user gateway
+topic read campus/+/telemetry
+topic read campus/+/status
+topic write campus/node2/cmd
