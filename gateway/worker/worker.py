@@ -174,7 +174,9 @@ def main():
     client.reconnect_delay_set(min_delay=1, max_delay=10)
 
     signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
-    client.connect(MQTT_HOST, MQTT_PORT, keepalive=30)
+    # connect_async + retry_first_connection: keep trying if the broker
+    # is not up yet (for example when the Pi is still booting)
+    client.connect_async(MQTT_HOST, MQTT_PORT, keepalive=30)
     client.loop_forever(retry_first_connection=True)
 
 
