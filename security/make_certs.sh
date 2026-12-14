@@ -2,6 +2,8 @@
 # Creates the HazeGuard PKI in security/certs/:
 #   ca.crt / ca.key           our own certificate authority
 #   server.crt / server.key   the broker, valid for the Pi's IP and hostnames
+#                             (the IP is also listed as a DNS name, because some
+#                             ESP32 TLS versions only match DNS names)
 #   node1, node2, gateway     one client certificate per device (CN = MQTT username for the ACL)
 #   rogue.crt / rogue.key     signed by a different CA, used to show the broker rejecting it
 #
@@ -39,7 +41,7 @@ cat > server.ext <<EOF
 basicConstraints=CA:FALSE
 keyUsage=digitalSignature,keyEncipherment
 extendedKeyUsage=serverAuth
-subjectAltName=IP:$BROKER_IP,IP:127.0.0.1,DNS:localhost,DNS:mosquitto,DNS:$EXTRA_HOST,DNS:$EXTRA_HOST.local
+subjectAltName=IP:$BROKER_IP,DNS:$BROKER_IP,IP:127.0.0.1,DNS:localhost,DNS:mosquitto,DNS:$EXTRA_HOST,DNS:$EXTRA_HOST.local
 EOF
 sign server server.ext
 
