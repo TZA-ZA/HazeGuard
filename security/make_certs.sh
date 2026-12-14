@@ -66,4 +66,4 @@ chmod 600 ./*.key
 chmod 644 ./*.crt
 echo
 echo "Done. Files in $OUT"
-openssl x509 -in server.crt -noout -ext subjectAltName
+openssl x509 -in server.crt -noout -ext subjectAltName 2>/dev/null || true
