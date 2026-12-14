@@ -11,7 +11,7 @@
 //   DHT sensor library by Adafruit (click "Install all" for its dependency)
 //
 // Wiring: see docs or the setup guide. Dust LED on D25, dust Vo through a
-// 10k/20k divider on D34, DHT22 data on D27.
+// 10k/20k divider on D34, DHT22 data on D27, DHT22 power (+) on D32.
 
 #include <WiFi.h>
 #include <WiFiClientSecure.h>
@@ -39,6 +39,9 @@
 const int DUST_LED_PIN = 25;  // sensor pin 3
 const int DUST_OUT_PIN = 34;  // sensor pin 5 (Vo), through the divider
 const int DHT_PIN = 27;
+// The DHT22 is powered from this pin (3.3 V, it needs only about 1.5 mA), so
+// every wire for node 1 sits on the VIN side of the ESP32.
+const int DHT_POWER_PIN = 32;
 
 // ---------- settings ----------
 const char *NODE_ID = "node1";
@@ -171,7 +174,7 @@ void takeReading() {
   Serial.printf("[%lu] dust V %.3f  PM %.1f ug/m3  temp %.1f C  hum %.1f %%  %s  queued %d\n",
                 (unsigned long)r.seq, v, r.pm25, r.temp, r.hum,
                 r.offline ? "OFFLINE" : "online", qCount);
-  if (isnan(r.temp)) Serial.println("  DHT22 not answering: check its wiring to D27 and 3.3 V");
+  if (isnan(r.temp)) Serial.println("  DHT22 not answering: check + on D32, data on D27, - on GND");
 }
 
 // ---------- connection ----------
@@ -199,6 +202,9 @@ void setup() {
 
   pinMode(DUST_LED_PIN, OUTPUT);
   digitalWrite(DUST_LED_PIN, HIGH);  // LED off
+  pinMode(DHT_POWER_PIN, OUTPUT);
+  digitalWrite(DHT_POWER_PIN, HIGH);  // 3.3 V for the DHT22
+  delay(1000);                         // let it start up
   dht.begin();
 
   WiFi.mode(WIFI_STA);
