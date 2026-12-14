@@ -14,8 +14,9 @@
 //   MQTT by Joel Gaehwiler
 //   ArduinoJson by Benoit Blanchon
 //
-// Wiring: MQ-135 AO through a 10k/20k divider on D35, fan transistor base
-// through 1k on D26, alert LED through 220 ohm on D14.
+// Wiring (see docs/wiring.md): MQ-135 AO through a 10k/20k divider on D35,
+// TIP122 base through 1k on D26 (fan on the collector, 1N4148 across the fan),
+// alert LED through 220 ohm on D14.
 
 #include <WiFi.h>
 #include <WiFiClientSecure.h>
@@ -42,7 +43,7 @@
 const int MQ_PIN = 35;   // MQ-135 AO, through the divider
 const int FAN_PIN = 26;  // 2N2222 base, through 1k
 const int LED_PIN = 14;  // alert LED, through 220 ohm
-// Fan driver type. false: transistor (2N2222, S8050, BC547...), HIGH = fan on.
+// Fan driver type. false: transistor (TIP122, 2N2222, S8050, BC547...), HIGH = fan on.
 // true: relay module that switches on when its IN pin is LOW (most blue relay boards).
 const bool FAN_ACTIVE_LOW = false;
 

@@ -10,7 +10,7 @@
 //   ArduinoJson by Benoit Blanchon
 //   DHT sensor library by Adafruit (click "Install all" for its dependency)
 //
-// Wiring: see docs or the setup guide. Dust LED on D25, dust Vo through a
+// Wiring: see docs/wiring.md. 220 ohm + 220 uF on the dust LED supply. Dust LED on D25, dust Vo through a
 // 10k/20k divider on D34, DHT22 data on D27, DHT22 power (+) on D32.
 
 #include <WiFi.h>

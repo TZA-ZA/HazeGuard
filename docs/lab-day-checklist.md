@@ -1,5 +1,7 @@
 # Lab day checklist (Mon 14 Dec)
 
+Note: the gateway moved from the Raspberry Pi to a MacBook. The Pi steps below are kept for reference; the Mac commands are in the README, and the wiring is in docs/wiring.md.
+
 Save every output into `docs/evidence/` with the time in the file name.
 
 ## Before leaving home

@@ -2,7 +2,7 @@
 
 NET 3054 IoT Networking and Security, final project, Group 5.
 
-HazeGuard Campus watches outdoor haze and indoor air on campus. An outdoor ESP32 node measures particulate matter, temperature and humidity. An indoor ESP32 node measures CO2 and drives a ventilation fan and an alert LED. Both nodes publish over MQTT with TLS to a Mosquitto broker on a Raspberry Pi. A Python worker stores readings in InfluxDB with UTC timestamps, applies a moving average with hysteresis, and switches the fan. Grafana shows the live dashboard.
+HazeGuard Campus watches outdoor haze and indoor air on campus. An outdoor ESP32 node measures particulate matter, temperature and humidity. An indoor ESP32 node measures CO2 and drives a ventilation fan and an alert LED. Both nodes publish over MQTT with TLS to a Mosquitto broker running in Docker on the gateway machine (a MacBook in the final build; the same stack also runs on a Raspberry Pi). A Python worker stores readings in InfluxDB with UTC timestamps, applies a moving average with hysteresis, and switches the fan. Grafana shows the live dashboard.
 
 ## Team
 
@@ -12,6 +12,16 @@ HazeGuard Campus watches outdoor haze and indoor air on campus. An outdoor ESP32
 | Nay Myo Thiiha | 24019432 | Hardware and devices lead |
 | Wesly Tang | 24018780 | Networking and protocols lead |
 | Ashton Tang Cheok Hern | 24079220 | Data and cloud lead |
+
+## Hardware
+
+| Node | Board | Sensors | Actuators |
+|---|---|---|---|
+| node1 (outdoor) | ESP32 DevKit V1 | Sharp GP2Y1014AUVF dust (PM), DHT22 temperature and humidity | none |
+| node2 (indoor) | ESP32 DevKit V1 | MQ-135 gas sensor (CO2 estimate) | 4010 5 V fan through a TIP122 with a 1N4148 flyback diode, alert LED |
+| gateway | MacBook (Docker Desktop) | | |
+
+Hole-by-hole wiring for both breadboards, with pictures and resistor colour codes: [docs/wiring.md](docs/wiring.md).
 
 ## Repository layout
 
@@ -23,7 +33,7 @@ gateway/
   worker/            Python ingestion, rules and actuation
   grafana/           provisioned data source and dashboard
 security/            certificate script (CA, server and per-device client certs)
-scripts/             Pi setup and helper scripts
+scripts/             Pi setup script and mq.sh (Mosquitto clients through Docker)
 docs/                minutes, evidence (scans, captures, test logs)
 ```
 
@@ -60,7 +70,22 @@ cd security
 ./make_certs.sh <broker-ip>
 ```
 
-## Running on the Raspberry Pi
+## Running the gateway on a Mac
+
+This is the final setup. Docker Desktop must be running.
+
+```bash
+cd gateway
+bash make_env.sh            # random passwords, prints the Grafana login
+bash up.sh plain            # before-hardening evidence only
+bash ../security/make_certs.sh <mac-ip>
+bash ../security/certs_to_firmware.sh
+bash up.sh tls              # final system
+```
+
+The broker address in each node's secrets.h is the Mac's Wi-Fi IP (`ipconfig getifaddr en0`). To test the broker without installing Mosquitto, use `bash scripts/mq.sh mosquitto_sub ...`.
+
+## Running on the Raspberry Pi (alternative)
 
 See `scripts/setup_pi.sh`. It installs Docker, hardens the OS (firewall, SSH keys only, unused services off) and starts the same stack.
 
