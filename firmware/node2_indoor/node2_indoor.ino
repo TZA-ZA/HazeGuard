@@ -42,6 +42,9 @@
 const int MQ_PIN = 35;   // MQ-135 AO, through the divider
 const int FAN_PIN = 26;  // 2N2222 base, through 1k
 const int LED_PIN = 14;  // alert LED, through 220 ohm
+// Fan driver type. false: transistor (2N2222, S8050, BC547...), HIGH = fan on.
+// true: relay module that switches on when its IN pin is LOW (most blue relay boards).
+const bool FAN_ACTIVE_LOW = false;
 
 // ---------- settings ----------
 const char *NODE_ID = "node2";
@@ -155,7 +158,7 @@ void calibrate() {
 // ---------- actuators ----------
 
 void applyOutputs() {
-  digitalWrite(FAN_PIN, fanOn ? HIGH : LOW);
+  digitalWrite(FAN_PIN, (fanOn != FAN_ACTIVE_LOW) ? HIGH : LOW);
   digitalWrite(LED_PIN, ledOn ? HIGH : LOW);
 }
 
@@ -261,6 +264,7 @@ void setup() {
   Serial.println();
   Serial.printf("HazeGuard node 2, %s mode\n", USE_TLS ? "TLS 8883" : "PLAIN 1883");
 
+  digitalWrite(FAN_PIN, FAN_ACTIVE_LOW ? HIGH : LOW);  // set the off level before enabling the pin
   pinMode(FAN_PIN, OUTPUT);
   pinMode(LED_PIN, OUTPUT);
   applyOutputs();  // both off at start
