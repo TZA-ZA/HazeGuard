@@ -7,6 +7,8 @@
 # Find the right values first with:  ip -4 addr show wlan0  and  ip route
 # Leave STATIC_IP out to keep DHCP. Set it last on the day, because the
 # SSH session drops when the address changes.
+# QUICK=1 skips the full system upgrade (it can take 20+ minutes on a
+# phone hotspot). Run it again later without QUICK to upgrade.
 
 set -euo pipefail
 
@@ -14,6 +16,7 @@ set -euo pipefail
 PI_USER="${SUDO_USER:-$(logname)}"
 STATIC_IP="${STATIC_IP:-}"
 ROUTER="${ROUTER:-}"
+QUICK="${QUICK:-0}"
 
 step() { echo; echo "==== $*"; }
 
@@ -23,7 +26,7 @@ sed -i 's/127.0.1.1.*/127.0.1.1\thazeguard-gw/' /etc/hosts
 
 step "System updates"
 apt-get update
-apt-get -y full-upgrade
+if [[ "$QUICK" != 1 ]]; then apt-get -y full-upgrade; else echo "QUICK=1: skipping full-upgrade"; fi
 apt-get -y install ca-certificates curl gnupg git ufw nmap tcpdump mosquitto-clients
 
 step "Docker (official Debian repository)"

@@ -21,7 +21,7 @@ esac
 if [[ ! -f .env ]]; then
   echo "Copy .env.example to .env and set your own values first."; exit 1
 fi
-if grep -q "change-me" .env; then
+if grep -qE "^[^#]*change-me" .env; then
   echo "Refusing to start: .env still contains change-me values."; exit 1
 fi
 
