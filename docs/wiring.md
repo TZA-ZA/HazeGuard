@@ -1,10 +1,8 @@
 # Wiring
 
-Both nodes are built on half-size breadboards. The ESP32 DevKit V1 sits in rows 1 to 15 with its EN pin in row 1. EN is at the antenna end; the USB port is at the VIN end, in row 15. Every wire goes on its VIN side, so the other side can stay covered.
+Both nodes are built on half-size breadboards. The ESP32 DevKit V1 sits in rows 1 to 15 with its USB port at row 1. That puts VIN in row 1 and EN (at the antenna end) in row 15. Every wire goes on the VIN side, so the other side can stay covered.
 
-If the ESP32 is in the other way round (USB port at row 1), the pins are reversed: row = 16 minus the row below. VIN 1, GND 2, D14 5, D27 6, D26 7, D25 8, D32 10, D35 11, D34 12. The holes from row 16 down do not change. Either way, the rule is the same: each ESP32 jumper goes in the free hole next to the pin whose printed label matches.
-
-On a standard DevKit V1 the VIN side reads, from the antenna end: EN, VP, VN, D34, D35, D32, D33, D25, D26, D27, D14, D12, D13, GND, VIN.
+From the USB end the VIN side reads: VIN, GND, D13, D12, D14, D27, D26, D25, D33, D32, D35, D34, VN, VP, EN. The holes from row 16 down hold the other parts. If your board sits differently, put each ESP32 jumper in the free hole next to the pin whose printed label matches.
 
 Rails: VIN goes to the red + rail (5 V) and GND to the blue − rail. No part uses the 3V3 pin.
 
@@ -14,8 +12,8 @@ Pictures: [node 1](wiring/node1.svg) and [node 2](wiring/node2.svg).
 
 | Part | Holes | Notes |
 | --- | --- | --- |
-| ESP32 VIN | j15 to + rail | 5 V for the dust sensor |
-| ESP32 GND | j14 to − rail | |
+| ESP32 VIN | j1 to + rail | 5 V for the dust sensor |
+| ESP32 GND | j2 to − rail | |
 | 220 Ω resistor | + rail to j18 | dust sensor LED supply (the datasheet uses 150 Ω; 220 Ω reads slightly lower, corrected by DUST_VOC) |
 | 220 µF capacitor | long leg h18, striped leg h19 | |
 | Jumper | j19 to − rail | |
@@ -28,18 +26,18 @@ Pictures: [node 1](wiring/node1.svg) and [node 2](wiring/node2.svg).
 | 10 kΩ resistor | h25 to h27 | divider bottom, first half |
 | 10 kΩ resistor | g27 to g29 | divider bottom, second half (two 10 kΩ = 20 kΩ) |
 | Jumper | j29 to − rail | |
-| Jumper | f25 to j4 (D34) | divider output, about 2/3 of Vo |
+| Jumper | f25 to j12 (D34) | divider output, about 2/3 of Vo |
 | Dust pin 6 (Vcc) | + rail | |
-| DHT22 + | j6 (D32) | the firmware drives D32 high to power the sensor (3.3 V) |
-| DHT22 out | j10 (D27) | 3-pin module has its own pull-up; a bare sensor needs 10 kΩ from out to + |
+| DHT22 + | j10 (D32) | the firmware drives D32 high to power the sensor (3.3 V) |
+| DHT22 out | j6 (D27) | 3-pin module has its own pull-up; a bare sensor needs 10 kΩ from out to + |
 | DHT22 − | − rail (row 30) | |
 
 ## Node 2 (indoor): MQ-135, fan and alert LED
 
 | Part | Holes | Notes |
 | --- | --- | --- |
-| ESP32 VIN | j15 to + rail | |
-| ESP32 GND | j14 to − rail | |
+| ESP32 VIN | j1 to + rail | |
+| ESP32 GND | j2 to − rail | |
 | MQ-135 VCC | + rail | heater needs 5 V |
 | MQ-135 GND | − rail | |
 | MQ-135 DO | not connected | |
@@ -48,15 +46,16 @@ Pictures: [node 1](wiring/node1.svg) and [node 2](wiring/node2.svg).
 | 10 kΩ resistor | h20 to h22 | divider bottom, first half |
 | 10 kΩ resistor | g22 to g24 | divider bottom, second half (two 10 kΩ = 20 kΩ) |
 | Jumper | j24 to − rail | |
-| Jumper | f20 to j5 (D35) | divider output |
+| Jumper | f20 to j11 (D35) | divider output |
 | 1 kΩ resistor | i23 to i25 | transistor base resistor |
-| Jumper | f23 to j9 (D26) | |
+| Jumper | f23 to j7 (D26) | |
 | TIP122 | h25 B, h26 C, h27 E | Darlington NPN; facing the printed side, legs down, the order is B, C, E |
+| 10 kΩ resistor | j25 to − rail | holds the TIP122 off while the ESP32 starts |
 | Jumper | j27 to − rail | emitter to ground |
 | Fan black (−) | f26 | collector |
 | Fan red (+) | + rail | |
 | 1N4148 diode | j26 to + rail, band at the + rail | flyback diode across the fan |
-| Jumper | j11 (D14) to f28 | |
+| Jumper | j5 (D14) to f28 | |
 | 220 Ω resistor | h28 to h30 | LED current limit |
 | LED | long leg j30, short leg − rail | alert LED, switched with the fan |
 
