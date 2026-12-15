@@ -23,13 +23,14 @@ Pictures: [node 1](wiring/node1.svg) and [node 2](wiring/node2.svg).
 | Dust pin 4 (S-GND) | − rail | |
 | Dust pin 5 (Vo) | f23 | |
 | 10 kΩ resistor | j23 to j25 | divider top |
-| 20 kΩ resistor | h25 to h27 | divider bottom |
-| Jumper | j27 to − rail | |
+| 10 kΩ resistor | h25 to h27 | divider bottom, first half |
+| 10 kΩ resistor | g27 to g29 | divider bottom, second half (two 10 kΩ = 20 kΩ) |
+| Jumper | j29 to − rail | |
 | Jumper | f25 to j4 (D34) | divider output, about 2/3 of Vo |
 | Dust pin 6 (Vcc) | + rail | |
 | DHT22 + | j6 (D32) | the firmware drives D32 high to power the sensor (3.3 V) |
 | DHT22 out | j10 (D27) | 3-pin module has its own pull-up; a bare sensor needs 10 kΩ from out to + |
-| DHT22 − | − rail | |
+| DHT22 − | − rail (row 30) | |
 
 ## Node 2 (indoor): MQ-135, fan and alert LED
 
@@ -42,8 +43,9 @@ Pictures: [node 1](wiring/node1.svg) and [node 2](wiring/node2.svg).
 | MQ-135 DO | not connected | |
 | MQ-135 AO | f18 | |
 | 10 kΩ resistor | j18 to j20 | divider top |
-| 20 kΩ resistor | h20 to h22 | divider bottom |
-| Jumper | j22 to − rail | |
+| 10 kΩ resistor | h20 to h22 | divider bottom, first half |
+| 10 kΩ resistor | g22 to g24 | divider bottom, second half (two 10 kΩ = 20 kΩ) |
+| Jumper | j24 to − rail | |
 | Jumper | f20 to j5 (D35) | divider output |
 | 1 kΩ resistor | i23 to i25 | transistor base resistor |
 | Jumper | f23 to j9 (D26) | |
@@ -64,7 +66,6 @@ The TIP122 drops about 1 V when on, so the fan runs at about 4 V. Any small NPN 
 | --- | --- | --- | --- |
 | 220 Ω | 2 | red red brown gold | red red black black brown |
 | 1 kΩ | 1 | brown black red gold | brown black black brown brown |
-| 10 kΩ | 3 | brown black orange gold | brown black black red brown |
-| 20 kΩ | 2 | red black orange gold | red black black red brown |
+| 10 kΩ | 6 (7 with a bare 4-pin DHT22) | brown black orange gold | brown black black red brown |
 
-Two 10 kΩ in a row can stand in for a 20 kΩ.
+Each divider uses three 10 kΩ: one on top and two in a row on the bottom, which together make 20 kΩ. A single 20 kΩ (red black orange gold) works in place of each bottom pair.

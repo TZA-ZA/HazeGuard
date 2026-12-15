@@ -22,7 +22,7 @@
 <g fill="none" stroke-width="4" stroke-linecap="round">
 <path d="M278 284H318" stroke="#D32F2F"/>
 <path d="M278 268H334" stroke="#2A2A2A"/>
-<path d="M278 396H334" stroke="#2A2A2A"/>
+<path d="M278 428H334" stroke="#2A2A2A"/>
 <path d="M278 476H334" stroke="#2A2A2A"/>
 <path d="M214 364C196 320 300 300 300 220C300 160 292 124 278 124" stroke="#2E9E4F"/>
 <path d="M214 412C186 370 296 320 296 250C296 210 290 188 278 188" stroke="#7E57C2"/>
@@ -32,9 +32,10 @@
 <path d="M430 140C360 140 240 300 214 332" stroke="#2E9E4F"/>
 <path d="M444 250C380 250 340 390 318 412" stroke="#D32F2F"/>
 <path d="M444 272C370 272 240 430 214 460" stroke="#2A2A2A"/></g>
-<g stroke="#9E9E9E" stroke-width="1.5" fill="none"><path d="M278 332V364"/><path d="M246 364V396"/><path d="M262 412V444"/><path d="M246 492V524"/><path d="M278 460H318"/><path d="M278 524H334"/></g>
+<g stroke="#9E9E9E" stroke-width="1.5" fill="none"><path d="M278 332V364"/><path d="M246 364V396"/><path d="M230 396V428"/><path d="M262 412V444"/><path d="M246 492V524"/><path d="M278 460H318"/><path d="M278 524H334"/></g>
 <rect x="273" y="338" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="273" y="341" width="10" height="3" fill="#7A4A1E"/><rect x="273" y="346" width="10" height="3" fill="#1A1A1A"/><rect x="273" y="351" width="10" height="3" fill="#F28C1C"/><rect x="273" y="356" width="10" height="2" fill="#C9A227"/>
-<rect x="241" y="370" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="241" y="373" width="10" height="3" fill="#D22B2B"/><rect x="241" y="378" width="10" height="3" fill="#1A1A1A"/><rect x="241" y="383" width="10" height="3" fill="#F28C1C"/><rect x="241" y="388" width="10" height="2" fill="#C9A227"/>
+<rect x="241" y="370" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="241" y="373" width="10" height="3" fill="#7A4A1E"/><rect x="241" y="378" width="10" height="3" fill="#1A1A1A"/><rect x="241" y="383" width="10" height="3" fill="#F28C1C"/><rect x="241" y="388" width="10" height="2" fill="#C9A227"/>
+<rect x="225" y="402" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="225" y="405" width="10" height="3" fill="#7A4A1E"/><rect x="225" y="410" width="10" height="3" fill="#1A1A1A"/><rect x="225" y="415" width="10" height="3" fill="#F28C1C"/><rect x="225" y="420" width="10" height="2" fill="#C9A227"/>
 <rect x="257" y="418" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="257" y="421" width="10" height="3" fill="#7A4A1E"/><rect x="257" y="426" width="10" height="3" fill="#1A1A1A"/><rect x="257" y="431" width="10" height="3" fill="#D22B2B"/><rect x="257" y="436" width="10" height="2" fill="#C9A227"/>
 <rect x="241" y="498" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="241" y="501" width="10" height="3" fill="#D22B2B"/><rect x="241" y="506" width="10" height="3" fill="#D22B2B"/><rect x="241" y="511" width="10" height="3" fill="#7A4A1E"/><rect x="241" y="516" width="10" height="2" fill="#C9A227"/>
 <rect x="226" y="434" width="10" height="52" rx="2" fill="#B9BDC3" stroke="#8C9096"/>
@@ -50,8 +51,8 @@
 <circle cx="509" cy="285" r="54" fill="#333333"/><circle cx="509" cy="285" r="15" fill="#1A1A1A"/>
 <text class="th" x="509" y="372" text-anchor="middle" style="fill:#3F4348">Fan</text>
 <text class="ts" x="214" y="430" text-anchor="end" style="fill:#5A554B">TIP122</text>
-<text class="ts" x="40" y="610">MQ-135: VCC to + rail, GND to − rail, AO to f18 · 10 kΩ j18 to j20 · 20 kΩ h20 to h22</text>
-<text class="ts" x="40" y="630">Jumpers: j22 to − rail, f20 to j5 (D35), f23 to j9 (D26), j27 to − rail, j11 to f28</text>
+<text class="ts" x="40" y="610">MQ-135: VCC to + rail, GND to − rail, AO to f18 · 10 kΩ j18 to j20, h20 to h22, g22 to g24</text>
+<text class="ts" x="40" y="630">Jumpers: j24 to − rail, f20 to j5 (D35), f23 to j9 (D26), j27 to − rail, j11 to f28</text>
 <text class="ts" x="40" y="650">TIP122 (metal tab on the left): h25 B, h26 C, h27 E · 1 kΩ i23 to i25 · 1N4148 j26 to + rail</text>
 <text class="ts" x="40" y="670">Fan red to + rail, black to f26 · 220 Ω h28 to h30 · LED long leg j30, short leg − rail</text>
 </svg>

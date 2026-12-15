@@ -23,7 +23,7 @@
 <path d="M278 284H318" stroke="#D32F2F"/>
 <path d="M278 268H334" stroke="#2A2A2A"/>
 <path d="M278 348H334" stroke="#2A2A2A"/>
-<path d="M278 476H334" stroke="#2A2A2A"/>
+<path d="M278 508H334" stroke="#2A2A2A"/>
 <path d="M214 444C196 400 300 360 300 250C300 160 292 108 278 108" stroke="#2E9E4F"/>
 <path d="M430 80C360 80 260 300 214 332" stroke="#EF8B2C"/>
 <path d="M430 100C370 100 360 340 334 364" stroke="#2A2A2A"/>
@@ -33,13 +33,13 @@
 <path d="M430 180C370 180 340 380 318 396" stroke="#D32F2F"/>
 <path d="M430 275C360 275 320 140 278 140" stroke="#E64A19"/>
 <path d="M430 295C350 295 320 204 278 204" stroke="#7E57C2"/>
-<path d="M430 315C380 315 360 490 334 508" stroke="#2A2A2A"/></g>
-<g stroke="#9E9E9E" stroke-width="1.5" fill="none"><path d="M278 332H318"/><path d="M278 412V444"/><path d="M246 444V476"/></g>
+<path d="M430 315C380 315 360 500 334 524" stroke="#2A2A2A"/></g>
+<g stroke="#9E9E9E" stroke-width="1.5" fill="none"><path d="M278 332H318"/><path d="M278 412V444"/><path d="M246 444V476"/><path d="M230 476V508"/></g>
 <rect x="286" y="327" width="24" height="10" rx="4" fill="#E8D3A8"/><rect x="290" y="327" width="3" height="10" fill="#D22B2B"/><rect x="295" y="327" width="3" height="10" fill="#D22B2B"/><rect x="300" y="327" width="3" height="10" fill="#7A4A1E"/><rect x="306" y="327" width="2" height="10" fill="#C9A227"/>
 <rect x="273" y="418" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="273" y="421" width="10" height="3" fill="#7A4A1E"/><rect x="273" y="426" width="10" height="3" fill="#1A1A1A"/><rect x="273" y="431" width="10" height="3" fill="#F28C1C"/><rect x="273" y="436" width="10" height="2" fill="#C9A227"/>
-<rect x="241" y="450" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="241" y="453" width="10" height="3" fill="#D22B2B"/><rect x="241" y="458" width="10" height="3" fill="#1A1A1A"/><rect x="241" y="463" width="10" height="3" fill="#F28C1C"/><rect x="241" y="468" width="10" height="2" fill="#C9A227"/>
+<rect x="241" y="450" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="241" y="453" width="10" height="3" fill="#7A4A1E"/><rect x="225" y="482" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="225" y="485" width="10" height="3" fill="#7A4A1E"/><rect x="225" y="490" width="10" height="3" fill="#1A1A1A"/><rect x="225" y="495" width="10" height="3" fill="#F28C1C"/><rect x="225" y="500" width="10" height="2" fill="#C9A227"/><rect x="241" y="458" width="10" height="3" fill="#1A1A1A"/><rect x="241" y="463" width="10" height="3" fill="#F28C1C"/><rect x="241" y="468" width="10" height="2" fill="#C9A227"/>
 <circle cx="232" cy="340" r="12" fill="#1E4F8F"/><path d="M236 329A12 12 0 0 1 236 351" fill="none" stroke="#D9DDE3" stroke-width="3"/><circle cx="232" cy="340" r="6" fill="#B7BCC3"/>
-<g fill="#111"><circle cx="278" cy="108" r="3"/><circle cx="278" cy="140" r="3"/><circle cx="278" cy="172" r="3"/><circle cx="278" cy="204" r="3"/><circle cx="214" cy="332" r="3"/><circle cx="214" cy="412" r="3"/><circle cx="214" cy="444" r="3"/><circle cx="318" cy="396" r="3"/><circle cx="334" cy="364" r="3"/><circle cx="334" cy="380" r="3"/><circle cx="334" cy="508" r="3"/></g>
+<g fill="#111"><circle cx="278" cy="108" r="3"/><circle cx="278" cy="140" r="3"/><circle cx="278" cy="172" r="3"/><circle cx="278" cy="204" r="3"/><circle cx="214" cy="332" r="3"/><circle cx="214" cy="412" r="3"/><circle cx="214" cy="444" r="3"/><circle cx="318" cy="396" r="3"/><circle cx="334" cy="364" r="3"/><circle cx="334" cy="380" r="3"/><circle cx="334" cy="524" r="3"/></g>
 <rect x="436" y="56" width="190" height="140" rx="8" fill="#B9BDC3" stroke="#8C9096"/>
 <circle cx="560" cy="126" r="22" fill="#2B2B2B"/><circle cx="560" cy="126" r="10" fill="#555"/><circle cx="500" cy="96" r="7" fill="#2B2B2B"/>
 <rect x="424" y="72" width="14" height="116" rx="2" fill="#F2F2F2" stroke="#C8C8C8"/>
@@ -50,7 +50,7 @@
 <g style="fill:#FFFFFF"><text class="ts" x="440" y="279">+</text><text class="ts" x="440" y="299">out</text><text class="ts" x="440" y="319">−</text></g>
 <text class="th" x="530" y="358" text-anchor="middle" style="fill:#3F4348">DHT22</text>
 <text class="ts" x="40" y="610">220 Ω: + rail to j18 · capacitor long leg h18, striped leg h19 · jumper j19 to − rail</text>
-<text class="ts" x="40" y="630">10 kΩ: j23 to j25 · 20 kΩ: h25 to h27 · jumper j27 to − rail · jumper f25 to j4 (D34)</text>
+<text class="ts" x="40" y="630">10 kΩ: j23 to j25, h25 to h27, g27 to g29 · jumper j29 to − rail · jumper f25 to j4 (D34)</text>
 <text class="ts" x="40" y="650">Dust: 1 to f18, 2 and 4 to − rail, 3 to j8 (D25), 5 to f23, 6 to + rail</text>
-<text class="ts" x="40" y="670">DHT22: + to j6 (D32), out to j10 (D27), − to − rail · VIN j15 to + rail, GND j14 to − rail</text>
+<text class="ts" x="40" y="670">DHT22: + to j6 (D32), out to j10 (D27), − to − rail row 30 · VIN j15 to + rail, GND j14 to − rail</text>
 </svg>
