@@ -13,11 +13,11 @@
 <g style="fill:#8A8478"><text class="ts" x="96" y="300" text-anchor="end">16</text><text class="ts" x="96" y="364" text-anchor="end">20</text><text class="ts" x="96" y="444" text-anchor="end">25</text><text class="ts" x="96" y="524" text-anchor="end">30</text>
 <text class="ts" x="214" y="556" text-anchor="middle">f</text><text class="ts" x="246" y="556" text-anchor="middle">h</text><text class="ts" x="262" y="556" text-anchor="middle">i</text><text class="ts" x="278" y="556" text-anchor="middle">j</text><text class="ts" x="318" y="556" text-anchor="middle">+</text><text class="ts" x="334" y="556" text-anchor="middle">−</text></g>
 <rect x="96" y="40" width="176" height="258" rx="6" fill="#1C1C1C"/>
-<rect x="166" y="30" width="36" height="18" rx="3" fill="#C8C8C8"/>
-<rect x="128" y="112" width="112" height="112" rx="4" fill="#CFD2D6" stroke="#9FA3A8"/>
-<text class="ts" x="184" y="166" text-anchor="middle" style="fill:#5A5E63">ESP32</text>
-<rect x="128" y="226" width="112" height="40" fill="#111111"/>
-<polyline points="138,256 150,236 162,256 174,236 186,256 198,236 210,256 222,236 230,250" fill="none" stroke="#C9A227" stroke-width="2"/>
+<rect x="166" y="290" width="36" height="18" rx="3" fill="#C8C8C8"/>
+<rect x="128" y="96" width="112" height="112" rx="4" fill="#CFD2D6" stroke="#9FA3A8"/>
+<text class="ts" x="184" y="150" text-anchor="middle" style="fill:#5A5E63">ESP32</text>
+<rect x="128" y="50" width="112" height="40" fill="#111111"/>
+<polyline points="138,80 150,60 162,80 174,60 186,80 198,60 210,80 222,60 230,74" fill="none" stroke="#C9A227" stroke-width="2"/>
 <g style="fill:#FFFFFF"><text class="ts" x="252" y="64" text-anchor="end">EN</text><text class="ts" x="252" y="128" text-anchor="end">D35</text><text class="ts" x="252" y="192" text-anchor="end">D26</text><text class="ts" x="252" y="224" text-anchor="end">D14</text><text class="ts" x="252" y="272" text-anchor="end">GND</text><text class="ts" x="252" y="290" text-anchor="end">VIN</text></g>
 <g fill="none" stroke-width="4" stroke-linecap="round">
 <path d="M278 284H318" stroke="#D32F2F"/>

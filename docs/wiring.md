@@ -1,8 +1,10 @@
 # Wiring
 
-Both nodes are built on half-size breadboards. The ESP32 DevKit V1 sits in rows 1 to 15 with its EN pin (USB end) in row 1, and every wire goes on its VIN side, so the other side can stay covered. If your board sits one row lower, add 1 to the ESP32 pin rows only.
+Both nodes are built on half-size breadboards. The ESP32 DevKit V1 sits in rows 1 to 15 with its EN pin in row 1. EN is at the antenna end; the USB port is at the VIN end, in row 15. Every wire goes on its VIN side, so the other side can stay covered.
 
-On a standard DevKit V1 the VIN side reads, from the USB end: EN, VP, VN, D34, D35, D32, D33, D25, D26, D27, D14, D12, D13, GND, VIN.
+If the ESP32 is in the other way round (USB port at row 1), the pins are reversed: row = 16 minus the row below. VIN 1, GND 2, D14 5, D27 6, D26 7, D25 8, D32 10, D35 11, D34 12. The holes from row 16 down do not change. Either way, the rule is the same: each ESP32 jumper goes in the free hole next to the pin whose printed label matches.
+
+On a standard DevKit V1 the VIN side reads, from the antenna end: EN, VP, VN, D34, D35, D32, D33, D25, D26, D27, D14, D12, D13, GND, VIN.
 
 Rails: VIN goes to the red + rail (5 V) and GND to the blue − rail. No part uses the 3V3 pin.
 
