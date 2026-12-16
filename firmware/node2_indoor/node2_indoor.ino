@@ -270,13 +270,22 @@ void setup() {
   pinMode(LED_PIN, OUTPUT);
   applyOutputs();  // both off at start
 
-  // Quick self-test so you can see the wiring works: LED and fan on for 2 s
-  Serial.println("self-test: fan and LED on for 2 seconds");
-  fanOn = ledOn = true;
+  // Quick self-test so you can see the wiring works. LED first, then the fan
+  // on its own, so the fan's start-up current does not add to the board's.
+  Serial.println("self-test: LED on for 1 second");
+  ledOn = true;
+  applyOutputs();
+  delay(1000);
+  ledOn = false;
+  applyOutputs();
+  delay(300);
+  Serial.println("self-test: fan on for 2 seconds");
+  fanOn = true;
   applyOutputs();
   delay(2000);
-  fanOn = ledOn = false;
+  fanOn = false;
   applyOutputs();
+  delay(500);  // let the supply settle before Wi-Fi starts
 
   WiFi.mode(WIFI_STA);
   WiFi.setAutoReconnect(true);
