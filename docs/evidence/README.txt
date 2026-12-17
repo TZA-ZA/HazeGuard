@@ -34,6 +34,7 @@ Gateway: MacBook M3, 172.20.10.6. Node 1: 172.20.10.2. Node 2: 172.20.10.3.
 04_tests_and_photos
   14_dashboard_latency_140ms_lost_0.png    end-to-end latency 140 ms, messages lost 0
   14b_dashboard_pm25_temp_hum_charts.png   PM2.5, temperature and humidity charts
+  16a..16e_power_*.jpg/.mp4                   node 1 135 mA; node 2 190 mA fan off, about 280 mA fan on
   18_dashboard_both_online_latency_19ms.png  both nodes online over TLS, 19 ms latency, 0 lost
   13a..13g_outage_*.png                    broker down 14:31:38 to 14:37:18 (5 min 40 s); node 2 queued
                                            about 70 readings, flushed on reconnect; no gap, 0 lost
@@ -47,4 +48,4 @@ Gateway: MacBook M3, 172.20.10.6. Node 1: 172.20.10.2. Node 2: 172.20.10.3.
 Not in this folder
   09_after.pcapng (48 MB) is kept with the submission files, not in Git.
   Private keys and certificates (security/certs) are never committed.
-  Power was estimated from datasheets; no USB meter reading yet.
+  Power measured on a Keysight E36313A at 5.00 V: see 16a to 16e.
