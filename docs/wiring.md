@@ -52,7 +52,7 @@ Pictures: [node 1](wiring/node1.svg) and [node 2](wiring/node2.svg).
 | 9013 NPN transistor | h25 C, h26 B, h27 E | facing the flat printed side, legs down, the order is E, B, C left to right, so turn it so C lands on h25 |
 | 10 kΩ resistor | j26 to − rail | base pull-down, holds the 9013 off while the ESP32 starts |
 | Jumper | j27 to − rail | emitter to ground |
-| Fan black (−) | f26 | collector |
+| Fan black (−) | f25 | collector |
 | Fan red (+) | + rail | |
 | Jumper | j5 (D14) to f28 | |
 | 220 Ω resistor | h28 to h30 | LED current limit |
