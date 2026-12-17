@@ -25,7 +25,7 @@ Hole-by-hole wiring for both breadboards, with pictures and resistor colour code
 
 ## Results
 
-Measured on 16 and 17 December 2026 in the IoT Lab (full details in the report and [docs/evidence](docs/evidence)):
+Measured on 16 and 17 December 2026 in the IoT Lab (evidence in [docs/evidence](docs/evidence)):
 
 | Test | Result |
 | --- | --- |
@@ -38,11 +38,9 @@ Measured on 16 and 17 December 2026 in the IoT Lab (full details in the report a
 
 ## Documents
 
-- Final report: [docs/report](docs/report)
-- Video script and shot list: [docs/video](docs/video)
-- Meeting minutes: [docs/minutes/meeting-minutes.md](docs/minutes/meeting-minutes.md)
 - Evidence: [docs/evidence](docs/evidence)
 - Wiring: [docs/wiring.md](docs/wiring.md)
+- Figures: [docs/figures](docs/figures)
 
 ## Repository layout
 
@@ -56,9 +54,6 @@ gateway/
 security/            certificate script (CA, server and per-device client certs)
 scripts/             Pi setup script and mq.sh (Mosquitto clients through Docker)
 docs/
-  report/            final technical report (Word and PDF)
-  video/             demonstration video script and shot list
-  minutes/           meeting minutes
   evidence/          scans, captures, attack tests, outage, power and CSV exports
   figures/           architecture diagram, node 2 circuit, system overview
   wiring/            breadboard drawings for both nodes
