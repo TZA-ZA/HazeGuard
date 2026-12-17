@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" font-family="Arial, Helvetica, sans-serif" font-size="24">
+  <rect width="1600" height="820" fill="#fff"/>
+  <!-- rails -->
+  <line x1="60" y1="60" x2="1540" y2="60" stroke="#C00000" stroke-width="5"/>
+  <text x="70" y="45" fill="#C00000" font-weight="bold">+5 V rail (from ESP32 VIN / supply)</text>
+  <line x1="60" y1="760" x2="1540" y2="760" stroke="#1F4E9E" stroke-width="5"/>
+  <text x="70" y="800" fill="#1F4E9E" font-weight="bold">GND rail</text>
+  <g stroke="#222" stroke-width="3" fill="none">
+    <!-- ESP32 -->
+    <rect x="80" y="240" width="300" height="360" rx="12" fill="#F2F2F2"/>
+    <line x1="160" y1="240" x2="160" y2="60"/>
+    <line x1="230" y1="600" x2="230" y2="760"/>
+    <!-- D35 from divider -->
+    <line x1="380" y1="330" x2="640" y2="330"/>
+    <!-- D26 to base resistor -->
+    <line x1="380" y1="430" x2="900" y2="430"/>
+    <!-- D14 to LED resistor -->
+    <line x1="380" y1="530" x2="1240" y2="530"/>
+
+    <!-- MQ-135 module -->
+    <rect x="440" y="110" width="260" height="110" rx="10" fill="#E8F0FA"/>
+    <line x1="480" y1="110" x2="480" y2="60"/>
+    <line x1="660" y1="110" x2="660" y2="90"/>
+    <line x1="660" y1="90" x2="740" y2="90"/>
+    <line x1="740" y1="90" x2="740" y2="760" stroke-dasharray="2 0"/>
+    <!-- AO -> 10k -> node -> 20k -> GND -->
+    <line x1="570" y1="220" x2="570" y2="250"/>
+    <rect x="555" y="250" width="30" height="60" fill="#fff"/>
+    <line x1="570" y1="310" x2="570" y2="330"/>
+    <line x1="570" y1="330" x2="640" y2="330"/>
+    <line x1="640" y1="330" x2="640" y2="345"/>
+    <rect x="625" y="345" width="30" height="50" fill="#fff"/>
+    <line x1="640" y1="395" x2="640" y2="405"/>
+    <line x1="640" y1="405" x2="700" y2="405"/>
+    <line x1="700" y1="405" x2="700" y2="760"/>
+
+    <!-- base resistor 1k -->
+    <rect x="900" y="415" width="80" height="30" fill="#fff"/>
+    <line x1="980" y1="430" x2="1040" y2="430"/>
+    <!-- 10k pull-down base to GND -->
+    <line x1="1010" y1="430" x2="1010" y2="560"/>
+    <rect x="995" y="560" width="30" height="80" fill="#fff"/>
+    <line x1="1010" y1="640" x2="1010" y2="760"/>
+    <!-- transistor 9013 -->
+    <circle cx="1080" cy="430" r="45" fill="#fff"/>
+    <line x1="1060" y1="400" x2="1060" y2="460"/>
+    <line x1="1040" y1="430" x2="1060" y2="430"/>
+    <line x1="1060" y1="415" x2="1100" y2="385"/>
+    <line x1="1060" y1="445" x2="1100" y2="475"/>
+    <line x1="1100" y1="385" x2="1100" y2="300"/>
+    <line x1="1100" y1="475" x2="1100" y2="760"/>
+    <!-- fan -->
+    <circle cx="1100" cy="210" r="50" fill="#FFF6E0"/>
+    <line x1="1100" y1="160" x2="1100" y2="60"/>
+    <line x1="1100" y1="260" x2="1100" y2="300"/>
+
+    <!-- LED path -->
+    <rect x="1240" y="515" width="80" height="30" fill="#fff"/>
+    <line x1="1320" y1="530" x2="1400" y2="530"/>
+    <polygon points="1400,505 1400,555 1440,530" fill="#FFD7D7"/>
+    <line x1="1440" y1="505" x2="1440" y2="555"/>
+    <line x1="1440" y1="530" x2="1480" y2="530"/>
+    <line x1="1480" y1="530" x2="1480" y2="760"/>
+  </g>
+  <g fill="#222">
+    <text x="230" y="290" text-anchor="middle" font-weight="bold">ESP32 DevKit V1</text>
+    <text x="100" y="340">D35 (ADC)</text>
+    <text x="100" y="440">D26</text>
+    <text x="100" y="540">D14</text>
+    <text x="172" y="230" font-size="20">VIN</text>
+    <text x="242" y="625" font-size="20">GND</text>
+    <text x="570" y="160" text-anchor="middle" font-weight="bold">MQ-135 module</text>
+    <text x="570" y="195" text-anchor="middle" font-size="20">VCC    AO    GND</text>
+    <text x="495" y="290" font-size="20">10 kΩ</text>
+    <text x="440" y="378" font-size="20">20 kΩ (2 × 10 kΩ)</text>
+    <text x="400" y="320" font-size="20">0 to 3.33 V</text>
+    <text x="900" y="405" font-size="20">1 kΩ</text>
+    <text x="840" y="610" font-size="20">10 kΩ pull-down</text>
+    <text x="1150" y="420" font-size="20" font-weight="bold">9013 NPN</text>
+    <text x="1150" y="448" font-size="20">C top, E bottom</text>
+    <text x="1170" y="200" font-size="20" font-weight="bold">4010 fan</text>
+    <text x="1170" y="228" font-size="20">5 V, 0.2 A rated</text>
+    <text x="1240" y="505" font-size="20">220 Ω</text>
+    <text x="1390" y="590" font-size="20">red LED</text>
+  </g>
+</svg>
