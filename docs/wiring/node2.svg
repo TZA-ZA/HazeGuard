@@ -31,18 +31,17 @@
 <path d="M430 100C380 100 360 310 334 332" stroke="#2A2A2A"/>
 <path d="M430 140C360 140 240 300 214 332" stroke="#2E9E4F"/>
 <path d="M444 250C380 250 340 390 318 412" stroke="#D32F2F"/>
-<path d="M444 272C370 272 240 430 214 460" stroke="#2A2A2A"/></g>
-<g stroke="#9E9E9E" stroke-width="1.5" fill="none"><path d="M278 332V364"/><path d="M246 364V396"/><path d="M230 396V428"/><path d="M262 412V444"/><path d="M246 492V524"/><path d="M278 460H318"/><path d="M278 524H334"/></g>
+<path d="M444 272C370 272 240 414 214 444" stroke="#2A2A2A"/></g>
+<g stroke="#9E9E9E" stroke-width="1.5" fill="none"><path d="M278 332V364"/><path d="M246 364V396"/><path d="M230 396V428"/><path d="M262 412V460"/><path d="M246 492V524"/><path d="M278 460H334"/><path d="M278 524H334"/></g>
 <rect x="273" y="338" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="273" y="341" width="10" height="3" fill="#7A4A1E"/><rect x="273" y="346" width="10" height="3" fill="#1A1A1A"/><rect x="273" y="351" width="10" height="3" fill="#F28C1C"/><rect x="273" y="356" width="10" height="2" fill="#C9A227"/>
 <rect x="241" y="370" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="241" y="373" width="10" height="3" fill="#7A4A1E"/><rect x="241" y="378" width="10" height="3" fill="#1A1A1A"/><rect x="241" y="383" width="10" height="3" fill="#F28C1C"/><rect x="241" y="388" width="10" height="2" fill="#C9A227"/>
 <rect x="225" y="402" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="225" y="405" width="10" height="3" fill="#7A4A1E"/><rect x="225" y="410" width="10" height="3" fill="#1A1A1A"/><rect x="225" y="415" width="10" height="3" fill="#F28C1C"/><rect x="225" y="420" width="10" height="2" fill="#C9A227"/>
-<rect x="257" y="418" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="257" y="421" width="10" height="3" fill="#7A4A1E"/><rect x="257" y="426" width="10" height="3" fill="#1A1A1A"/><rect x="257" y="431" width="10" height="3" fill="#D22B2B"/><rect x="257" y="436" width="10" height="2" fill="#C9A227"/>
+<rect x="257" y="426" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="257" y="429" width="10" height="3" fill="#7A4A1E"/><rect x="257" y="434" width="10" height="3" fill="#1A1A1A"/><rect x="257" y="439" width="10" height="3" fill="#D22B2B"/><rect x="257" y="444" width="10" height="2" fill="#C9A227"/>
 <rect x="241" y="498" width="10" height="20" rx="4" fill="#E8D3A8"/><rect x="241" y="501" width="10" height="3" fill="#D22B2B"/><rect x="241" y="506" width="10" height="3" fill="#D22B2B"/><rect x="241" y="511" width="10" height="3" fill="#7A4A1E"/><rect x="241" y="516" width="10" height="2" fill="#C9A227"/>
-<rect x="226" y="434" width="10" height="52" rx="2" fill="#B9BDC3" stroke="#8C9096"/>
-<rect x="236" y="436" width="14" height="48" rx="2" fill="#1A1A1A"/>
-<rect x="288" y="455" width="20" height="10" rx="4" fill="#E9A23B"/><rect x="302" y="455" width="4" height="10" fill="#1A1A1A"/>
+<path d="M240 436H252A8 24 0 0 1 252 484H240Z" fill="#1A1A1A"/>
+<rect x="292" y="455" width="22" height="10" rx="4" fill="#E8D3A8"/><rect x="295" y="455" width="3" height="10" fill="#7A4A1E"/><rect x="300" y="455" width="3" height="10" fill="#1A1A1A"/><rect x="305" y="455" width="3" height="10" fill="#F28C1C"/><rect x="310" y="455" width="2" height="10" fill="#C9A227"/>
 <circle cx="306" cy="524" r="8" fill="#E53935"/><circle cx="303" cy="521" r="2.5" fill="#FFB3AE"/>
-<g fill="#111"><circle cx="278" cy="236" r="3"/><circle cx="278" cy="156" r="3"/><circle cx="278" cy="124" r="3"/><circle cx="214" cy="332" r="3"/><circle cx="214" cy="364" r="3"/><circle cx="214" cy="412" r="3"/><circle cx="214" cy="460" r="3"/><circle cx="214" cy="492" r="3"/><circle cx="318" cy="316" r="3"/><circle cx="334" cy="332" r="3"/><circle cx="318" cy="412" r="3"/></g>
+<g fill="#111"><circle cx="278" cy="236" r="3"/><circle cx="278" cy="156" r="3"/><circle cx="278" cy="124" r="3"/><circle cx="214" cy="332" r="3"/><circle cx="214" cy="364" r="3"/><circle cx="214" cy="412" r="3"/><circle cx="214" cy="444" r="3"/><circle cx="214" cy="492" r="3"/><circle cx="318" cy="316" r="3"/><circle cx="334" cy="332" r="3"/><circle cx="318" cy="412" r="3"/></g>
 <rect x="430" y="56" width="140" height="112" rx="6" fill="#1F5FA8"/>
 <circle cx="520" cy="112" r="36" fill="#BFC3C8" stroke="#8C9096"/>
 <g style="fill:#FFFFFF"><text class="ts" x="440" y="84">VCC</text><text class="ts" x="440" y="104">GND</text><text class="ts" x="440" y="124">DO</text><text class="ts" x="440" y="144">AO</text></g>
@@ -50,9 +49,9 @@
 <rect x="444" y="220" width="130" height="130" rx="10" fill="#222222"/>
 <circle cx="509" cy="285" r="54" fill="#333333"/><circle cx="509" cy="285" r="15" fill="#1A1A1A"/>
 <text class="th" x="509" y="372" text-anchor="middle" style="fill:#3F4348">Fan</text>
-<text class="ts" x="214" y="430" text-anchor="end" style="fill:#5A554B">TIP122</text>
+<text class="ts" x="348" y="452" style="fill:#5A554B">9013</text>
 <text class="ts" x="40" y="610">MQ-135: VCC to + rail, GND to − rail, AO to f18 · 10 kΩ j18 to j20, h20 to h22, g22 to g24</text>
 <text class="ts" x="40" y="630">Jumpers: j24 to − rail, f20 to j11 (D35), f23 to j7 (D26), j27 to − rail, j5 (D14) to f28</text>
-<text class="ts" x="40" y="650">TIP122 (metal tab on the left): h25 B, h26 C, h27 E · 1 kΩ i23 to i25 · 1N4148 j26 to + rail</text>
-<text class="ts" x="40" y="670">Fan red to + rail, black to f26 · 220 Ω h28 to h30 · LED long leg j30, short leg − rail</text>
+<text class="ts" x="40" y="650">9013 (flat side facing you): h25 C, h26 B, h27 E · 1 kΩ i23 to i26 · 10 kΩ j26 to − rail</text>
+<text class="ts" x="40" y="670">Fan red to + rail, black to f25 · 220 Ω h28 to h30 · LED long leg j30, short leg − rail</text>
 </svg>

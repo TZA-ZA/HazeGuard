@@ -47,19 +47,18 @@ Pictures: [node 1](wiring/node1.svg) and [node 2](wiring/node2.svg).
 | 10 kΩ resistor | g22 to g24 | divider bottom, second half (two 10 kΩ = 20 kΩ) |
 | Jumper | j24 to − rail | |
 | Jumper | f20 to j11 (D35) | divider output |
-| 1 kΩ resistor | i23 to i25 | transistor base resistor |
+| 1 kΩ resistor | i23 to i26 | transistor base resistor |
 | Jumper | f23 to j7 (D26) | |
-| TIP122 | h25 B, h26 C, h27 E | Darlington NPN; facing the printed side, legs down, the order is B, C, E |
-| 10 kΩ resistor | j25 to − rail | holds the TIP122 off while the ESP32 starts |
+| 9013 NPN transistor | h25 C, h26 B, h27 E | facing the flat printed side, legs down, the order is E, B, C left to right, so turn it so C lands on h25 |
+| 10 kΩ resistor | j26 to − rail | base pull-down, holds the 9013 off while the ESP32 starts |
 | Jumper | j27 to − rail | emitter to ground |
 | Fan black (−) | f26 | collector |
 | Fan red (+) | + rail | |
-| 1N4148 diode | j26 to + rail, band at the + rail | flyback diode across the fan |
 | Jumper | j5 (D14) to f28 | |
 | 220 Ω resistor | h28 to h30 | LED current limit |
 | LED | long leg j30, short leg − rail | alert LED, switched with the fan |
 
-The TIP122 drops about 1 V when on, so the fan runs at about 4 V. Any small NPN (2N2222, S8050, BC547) works in its place with its own leg order, and a 1N4007 works in place of the 1N4148. A 5 V relay module also works; set `FAN_ACTIVE_LOW` in `node2_indoor.ino` if it switches on when IN is low.
+The first build used a TIP122, but the fan would not run through it, so it was replaced with a 9013 (gain grade H, marked H331). The flyback diode was left out after the fan ran reliably without it in testing. Any small NPN (2N2222, S8050, BC547) works in its place with its own leg order. A 5 V relay module also works; set `FAN_ACTIVE_LOW` in `node2_indoor.ino` if it switches on when IN is low.
 
 ## Resistor colour codes
 
