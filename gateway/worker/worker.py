@@ -45,6 +45,7 @@ avg_window = int(env("AVG_WINDOW", "5"))
 pm_avg = MovingAverage(avg_window)
 co2_avg = MovingAverage(avg_window)
 seqs = SequenceTracker()
+fan_state_sent = False  # has the current fan state been published since start?
 
 
 # ---------- storage ----------
@@ -114,10 +115,17 @@ def handle_telemetry(client, data):
 
     # Only live readings drive the fan; a replayed backlog describes the past
     if not buffered:
+        global fan_state_sent
         change = fan.update(pm_avg.value, co2_avg.value)
         if change:
             on, reason = change
             send_command(client, on, reason)
+            fan_state_sent = True
+        elif not fan_state_sent:
+            # After a worker restart the last retained command may still say ON.
+            # Send the current state once so node 2 matches the rule again.
+            send_command(client, fan.fan_on, "state after worker start")
+            fan_state_sent = True
 
 
 def send_command(client, on, reason):
