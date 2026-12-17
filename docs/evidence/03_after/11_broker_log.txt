@@ -1,0 +1,54 @@
+worker-1  | 2026-12-17 06:07:37,348 INFO connected to mosquitto:8883 (TLS on)
+worker-1  | 2026-12-17 06:07:37,348 INFO node2 is offline
+worker-1  | 2026-12-17 06:07:37,350 INFO node1 is offline
+worker-1  | 2026-12-17 06:07:37,351 INFO node2 is offline
+worker-1  | 2026-12-17 06:07:37,352 INFO node1 is offline
+worker-1  | 2026-12-17 06:07:41,286 INFO node2 is online
+worker-1  | 2026-12-17 06:07:41,297 INFO node1 is online
+worker-1  | 2026-12-17 06:07:41,399 INFO fan OFF: state after worker start
+worker-1  | 2026-12-17 06:12:36,683 INFO fan ON: CO2 avg 1141 > 1000
+worker-1  | 2026-12-17 06:13:12,315 INFO node2 is offline
+worker-1  | 2026-12-17 06:13:31,356 INFO node1 is offline
+worker-1  | 2026-12-17 06:13:31,840 INFO node1 is online
+worker-1  | 2026-12-17 06:13:46,369 INFO node2 is online
+worker-1  | 2026-12-17 06:14:01,471 INFO fan OFF: PM2.5 and CO2 back under OFF thresholds
+mosquitto-1  | chown: /mosquitto/config/mosquitto.conf: Read-only file system
+mosquitto-1  | chown: /mosquitto/config/acl: Read-only file system
+mosquitto-1  | chown: /mosquitto/certs/server.key: Read-only file system
+mosquitto-1  | chown: /mosquitto/certs/ca.crt: Read-only file system
+mosquitto-1  | chown: /mosquitto/certs/server.crt: Read-only file system
+mosquitto-1  | chown: /mosquitto/certs: Read-only file system
+mosquitto-1  | chown: /mosquitto/certs: Read-only file system
+mosquitto-1  | 1797487657: mosquitto version 2.0.23 starting
+mosquitto-1  | 1797487657: Config loaded from /mosquitto/config/mosquitto.conf.
+mosquitto-1  | 1797487657: Warning: File /mosquitto/config/acl has world readable permissions. Future versions will refuse to load this file.
+mosquitto-1  | To fix this, use `chmod 0700 /mosquitto/config/acl`.
+mosquitto-1  | 1797487657: Opening ipv4 listen socket on port 8883.
+mosquitto-1  | 1797487657: Opening ipv6 listen socket on port 8883.
+mosquitto-1  | 1797487657: mosquitto version 2.0.23 running
+mosquitto-1  | 1797487657: New connection from 172.18.0.4:44425 on port 8883.
+mosquitto-1  | 1797487657: New client connected from 172.18.0.4:44425 as gateway (p2, c0, k30, u'gateway').
+mosquitto-1  | 1797487659: New connection from 192.168.65.1:58725 on port 8883.
+mosquitto-1  | 1797487659: New connection from 192.168.65.1:50146 on port 8883.
+mosquitto-1  | 1797487661: New client connected from 192.168.65.1:50146 as node2 (p2, c1, k30, u'node2').
+mosquitto-1  | 1797487661: New client connected from 192.168.65.1:58725 as node1 (p2, c1, k30, u'node1').
+mosquitto-1  | 1797487827: New connection from 192.168.65.1:19039 on port 8883.
+mosquitto-1  | 1797487827: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+mosquitto-1  | 1797487827: Client <unknown> disconnected: Protocol error.
+mosquitto-1  | 1797487839: New connection from 192.168.65.1:35395 on port 8883.
+mosquitto-1  | 1797487839: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+mosquitto-1  | 1797487839: Client <unknown> disconnected: Protocol error.
+mosquitto-1  | 1797487847: New connection from 192.168.65.1:57264 on port 8883.
+mosquitto-1  | 1797487847: New client connected from 192.168.65.1:57264 as auto-EFF836CD-7416-582C-FEF3-0A5F307BCA8C (p2, c1, k60, u'node1').
+mosquitto-1  | 1797487847: Client auto-EFF836CD-7416-582C-FEF3-0A5F307BCA8C disconnected.
+mosquitto-1  | 1797487992: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+mosquitto-1  | 1797487992: Client node2 closed its connection.
+mosquitto-1  | 1797488010: New connection from 192.168.65.1:45347 on port 8883.
+mosquitto-1  | 1797488011: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+mosquitto-1  | 1797488011: Client node1 closed its connection.
+mosquitto-1  | 1797488011: New client connected from 192.168.65.1:45347 as node1 (p2, c1, k30, u'node1').
+mosquitto-1  | 1797488025: New connection from 192.168.65.1:44195 on port 8883.
+mosquitto-1  | 1797488026: New client connected from 192.168.65.1:44195 as node2 (p2, c1, k30, u'node2').
+mosquitto-1  | 1797488223: New connection from 192.168.65.1:49830 on port 8883.
+mosquitto-1  | 1797488223: New client connected from 192.168.65.1:49830 as auto-A585B543-A3DA-06B0-FBD5-CF28AFD195DE (p2, c1, k60, u'node1').
+mosquitto-1  | 1797488223: Client auto-A585B543-A3DA-06B0-FBD5-CF28AFD195DE disconnected.

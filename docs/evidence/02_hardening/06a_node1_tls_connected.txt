@@ -1,0 +1,7 @@
+Wi-Fi connected, my IP 172.20.10.2
+clock set (UTC)
+connecting to broker 172.20.10.6:8883 ...
+broker connected
+[0] dust V 0.287  PM 7.3 ug/m3  temp 20.3 C  hum 66.8 %  online  queued 1
+sent seq 0
+[1] dust V 0.213  PM 0.0 ug/m3  temp 20.3 C  hum 66.7 %  online  queued 1

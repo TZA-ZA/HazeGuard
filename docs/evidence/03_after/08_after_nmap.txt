@@ -1,0 +1,10 @@
+# Nmap 7.993 scan initiated Thu Dec 17 14:00:41 2026 as: nmap -sV -p 1-10000 -oN after_nmap.txt 172.20.10.6
+Nmap scan report for 172.20.10.6
+Host is up (0.000063s latency).
+Not shown: 9998 closed tcp ports (conn-refused)
+PORT     STATE SERVICE          VERSION
+3000/tcp open  http             Grafana http
+8883/tcp open  ssl/secure-mqtt?
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 17 14:00:49 2026 -- 1 IP address (1 host up) scanned in 8.10 seconds

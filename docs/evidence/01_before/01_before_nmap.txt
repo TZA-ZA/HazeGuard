@@ -1,0 +1,47 @@
+# Nmap 7.993 scan initiated Thu Dec 17 13:18:05 2026 as: nmap -sV -p 1-10000 -oN before_nmap.txt 172.20.10.6
+Nmap scan report for 172.20.10.6
+Host is up (0.000038s latency).
+Not shown: 9996 closed tcp ports (conn-refused)
+PORT     STATE SERVICE                  VERSION
+1883/tcp open  mosquitto version 2.0.23
+3000/tcp open  http                     Grafana http
+5000/tcp open  rtsp
+7000/tcp open  rtsp
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5000-TCP:V=7.993%I=7%D=12/17%Time=6B237094%P=x86_64-apple-darwin21.
+SF:6.0%r(GetRequest,8E,"HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x
+SF:200\r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x203\r\
+SF:nX-Apple-RequestReceivedTimestamp:\x2068202287\r\n\r\n")%r(RTSPRequest,
+SF:8E,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x2
+SF:0AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x205\r\nX-Apple-RequestR
+SF:eceivedTimestamp:\x2068202331\r\n\r\n")%r(HTTPOptions,8E,"HTTP/1\.1\x20
+SF:403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\
+SF:.1\r\nX-Apple-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:
+SF:\x2068207331\r\n\r\n")%r(FourOhFourRequest,8E,"HTTP/1\.1\x20403\x20Forb
+SF:idden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nX-App
+SF:le-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x206820734
+SF:4\r\n\r\n")%r(SIPOptions,A0,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-L
+SF:ength:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nCSeq:\x2042\x20OPTIONS\
+SF:r\nX-Apple-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x2
+SF:068207359\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port7000-TCP:V=7.993%I=7%D=12/17%Time=6B237099%P=x86_64-apple-darwin21.
+SF:6.0%r(RTSPRequest,8E,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\
+SF:x200\r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x208\r
+SF:\nX-Apple-RequestReceivedTimestamp:\x2068202232\r\n\r\n")%r(GetRequest,
+SF:8E,"HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x2
+SF:0AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x202\r\nX-Apple-RequestR
+SF:eceivedTimestamp:\x2068207248\r\n\r\n")%r(HTTPOptions,8E,"HTTP/1\.1\x20
+SF:403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\
+SF:.1\r\nX-Apple-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:
+SF:\x2068207299\r\n\r\n")%r(FourOhFourRequest,8E,"HTTP/1\.1\x20403\x20Forb
+SF:idden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nX-App
+SF:le-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x206820731
+SF:3\r\n\r\n")%r(SIPOptions,A0,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-L
+SF:ength:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nCSeq:\x2042\x20OPTIONS\
+SF:r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestReceivedTimestamp:\x2
+SF:068207326\r\n\r\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 17 13:18:33 2026 -- 1 IP address (1 host up) scanned in 27.99 seconds
